@@ -51,17 +51,17 @@ Over_Frame_3:
 
 					; Game Over (16x16)
 
-Over_Number:		equ 7			; Number of letters to load
+Over_Number:		equ 6			; Number of letters to load
 									; Max = 8
 
-Over_Position_1:	equ 192			; Land Position - Letter 1
-Over_Position_2:	equ 216			; Land Position - Letter 2
-Over_Position_3:	equ 240			; Land Position - Letter 3
-Over_Position_4:	equ 264			; Land Position - Letter 4
-Over_Position_5:	equ 312			; Land Position - Letter 5
-Over_Position_6:	equ 336			; Land Position - Letter 6
-Over_Position_7:	equ 360			; Land Position - Letter 7
-Over_Position_8:	equ 384			; Land Position - Letter 8
+Over_Position_1:	equ 204			; Land Position - Letter 1
+Over_Position_2:	equ 228			; Land Position - Letter 2
+Over_Position_3:	equ 276			; Land Position - Letter 3
+Over_Position_4:	equ 300			; Land Position - Letter 4
+Over_Position_5:	equ 324			; Land Position - Letter 5
+Over_Position_6:	equ 348			; Land Position - Letter 6
+Over_Position_7:	equ 372			; Land Position - Letter 7
+Over_Position_8:	equ 0			; Land Position - Letter 8 (Not Used)
 										
 ; ---------------------------------------------------------------------------------	
 
@@ -71,7 +71,7 @@ Over_Letter_1:		; Letter 1
 		  Set_of_Sprites	1					
 					
 							; Pal | Letter | Priority | X | Y | Hori Flip | Vert Flip | Width | Height | Link
-	      Font_Game_Over	PAL_1, "G", High, -12, -16, No, No, Pixels_24, Pixels_32, 0
+	      Font_Game_Over	PAL_1, "S", High, -12, -16, No, No, Pixels_24, Pixels_32, 0
 	
 					even	
 	
@@ -82,7 +82,7 @@ Over_Letter_2:		; Letter 2
 							; Set of Sprites
 		  Set_of_Sprites	1					
 					
-	      Font_Game_Over	PAL_1, "A", High, -12, -16, No, No, Pixels_24, Pixels_32, 1
+	      Font_Game_Over	PAL_1, "E", High, -12, -16, No, No, Pixels_24, Pixels_32, 1
 
 					even	
 					
@@ -93,7 +93,7 @@ Over_Letter_3:		; Letter 3
 							; Set of Sprites
 		  Set_of_Sprites	1					
 					
-	      Font_Game_Over	PAL_1, "M", High, -12, -16, No, No, Pixels_24, Pixels_32, 2
+	      Font_Game_Over	PAL_1, "A", High, -12, -16, No, No, Pixels_24, Pixels_32, 2
 
 					even	
 					
@@ -103,8 +103,8 @@ Over_Letter_4:		; Letter 4
 					
 							; Set of Sprites
 		  Set_of_Sprites	1					
-					
-	      Font_Game_Over	PAL_1, "E", High, -12, -16, No, No, Pixels_24, Pixels_32, 3
+		
+	      Font_Game_Over	PAL_1, "C", High, -12, -16, No, No, Pixels_24, Pixels_32, 2
 
 					even	
 					
@@ -115,7 +115,7 @@ Over_Letter_5:		; Letter 5
 							; Set of Sprites
 		  Set_of_Sprites	1					
 					
-	      Font_Game_Over	PAL_1, "O", High, -12, -16, No, No, Pixels_24, Pixels_32, 0
+	      Font_Game_Over	PAL_1, "A", High, -12, -16, No, No, Pixels_24, Pixels_32, 0
 	
 					even	
 	
@@ -126,7 +126,7 @@ Over_Letter_6:		; Letter 6
 							; Set of Sprites
 		  Set_of_Sprites	1					
 					
-	      Font_Game_Over	PAL_1, "V", High, -12, -16, No, No, Pixels_24, Pixels_32, 1
+	      Font_Game_Over	PAL_1, "B", High, -12, -16, No, No, Pixels_24, Pixels_32, 1
 
 					even	
 					
@@ -135,20 +135,21 @@ Over_Letter_6:		; Letter 6
 Over_Letter_7:		; Letter 7
 					
 							; Set of Sprites
-		  Set_of_Sprites	1					
+		  Set_of_Sprites	2					
 					
-	      Font_Game_Over	PAL_1, "E", High, -12, -16, No, No, Pixels_24, Pixels_32, 2
+	      Font_Game_Over	PAL_1, "O", High, -12, -16,  No, No, Pixels_24, Pixels_32, 3					
+	      Font_Game_Over	PAL_1, "/", High, -12, -32,  No, No, Pixels_24, Pixels_16, 3
 
 					even	
 					
 ; ---------------------------------------------------------------------------------	
 
-Over_Letter_8:		; Letter 8
+Over_Letter_8:		; Letter 8 (Not Used)
 					
 							; Set of Sprites
 		  Set_of_Sprites	1					
 					
-	      Font_Game_Over	PAL_1, "R", High, -12, -16, No, No, Pixels_24, Pixels_32, 3
+	      Font_Game_Over	PAL_1, "?", High, -12, -16, No, No, Pixels_24, Pixels_32, 3
 
 					even	
 					
